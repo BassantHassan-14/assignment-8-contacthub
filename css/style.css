@@ -1,0 +1,298 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+nav {
+  background-color: #fdfdfe;
+  z-index: 999999;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #eef0f4;
+}
+nav .navbrand span {
+  color: #7f22fe;
+}
+nav .navbrand .navbrand-icon {
+  background-color: #6931fa;
+  height: 40px;
+  width: 40px;
+  box-shadow: 0 6px 14px rgba(105, 49, 250, 0.35);
+}
+
+nav .right-side .profilePhoto {
+  width: 40px;
+  height: 40px;
+}
+nav .right-side .add {
+  transition: transform 0.2s ease-in;
+  background-color: #7b26fe;
+  color: #fff;
+}
+nav .right-side .add:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.hero {
+  background-color: #f8fafc;
+}
+.hero .icons {
+  height: 50px;
+  width: 50px;
+}
+.hero .users-icon {
+  background-color: #1f6eff;
+}
+.hero .favorit-icon {
+  background-color: #ff9500;
+}
+.hero .emergency-icon {
+  background-color: #f50b3d;
+}
+
+/* Avatar */
+.profile {
+  width: 100px;
+  height: 100px;
+  background-color: #2563eb;
+}
+.avatar {
+  width: 60px;
+  height: 60px;
+}
+.badge-dot {
+  width: 20px;
+  height: 20px;
+}
+.badge-star {
+  top: -7px;
+  right: -7px;
+  background: #fbbf24;
+}
+.badge-heart {
+  bottom: -7px;
+  right: -7px;
+  background: #f43f5e;
+}
+
+/* Icon boxes */
+.icon-box {
+  width: 30px;
+  height: 30px;
+}
+.ib-blue {
+  background: #dbe8ff;
+  color: #2563eb;
+}
+.ib-purple {
+  background: #f0e6ff;
+  color: #9333ea;
+}
+.ib-green {
+  background: #d9f7e8;
+  color: #16a34a;
+}
+
+/* Tags */
+
+.tag-family {
+  background: #dbe8ff;
+  color: #2563eb;
+}
+.tag-emergency {
+  background: #ffe4e8;
+  color: #e11d48;
+}
+
+/* Footer actions */
+.card-actions {
+  background: #fafbfc;
+}
+.act-btn {
+  width: 35px;
+  height: 35px;
+}
+.ab-call {
+  background: #ecfdf5;
+  color: #16a34a;
+  transition: background-color 0.3s ease;
+}
+.ab-mail {
+  background: #f5f3ff;
+  color: #9333ea;
+  transition: background-color 0.3s ease;
+}
+.ab-call:hover {
+  background: #d0fae5;
+}
+.ab-mail:hover {
+  background: #ede9fe;
+}
+.ab-edit,
+.ab-del,
+.ab-heart,
+.ab-star {
+  background-color: transparent;
+  color: #6b7280;
+}
+.ab-star:hover {
+  color: #ffb900;
+  background-color: #f3f4f6;
+}
+.ab-star.active {
+  background-color: #fef3c6;
+  color: #ffb900;
+}
+
+.ab-heart:hover {
+  color: #ff2056;
+  background-color: #f3f4f6;
+}
+.ab-heart.active {
+  color: #ff2056;
+
+  background-color: #ffe4e6;
+}
+
+.ab-edit:hover {
+  background: #eef2ff;
+  color: #5641f7;
+}
+.ab-del:hover {
+  background: #fff1f2;
+  color: #ec003f;
+}
+
+.header-fav {
+  background: #fff7e6;
+}
+.header-emg {
+  background: #fff0f1;
+}
+
+.header-icon {
+  width: 40px;
+  height: 40px;
+}
+.icon-fav {
+  background: linear-gradient(135deg, #ffb020, #f97316);
+}
+.icon-emg {
+  background: linear-gradient(135deg, #ff2d55, #e11d48);
+}
+
+.modal-overlay {
+  inset: 0;
+  z-index: 99999999999;
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(4px);
+}
+.modal-overlay.active {
+  display: flex;
+}
+.modal {
+  max-width: 512px;
+  max-height: 90vh;
+  animation: pop 0.2s ease-out;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+textarea {
+  resize: none;
+  min-height: 66px;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px solid #7c3aed;
+  background: #fff;
+}
+.checks label {
+  cursor: pointer;
+}
+
+.avatar2 {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #7c4dff, #5b3df5);
+}
+.contain {
+  background-color: #fafbfc;
+  width: 85%;
+}
+.iconPhone {
+  width: 35px;
+  height: 35px;
+  background-color: #d0fae5;
+  color: #00bc7d;
+}
+.contain:hover {
+  background-color: #fffbeb;
+}
+.contain:hover .iconPhone {
+  background-color: #00bc7d;
+  color: white;
+}
+
+.containEmrg {
+  background-color: #fafbfc;
+  width: 85%;
+}
+.iconPhoneEmrg {
+  width: 35px;
+  height: 35px;
+  background-color: #fef2f2;
+  color: #ff2056;
+}
+.containEmrg:hover {
+  background-color: #fff1f2;
+}
+.containEmrg:hover .iconPhoneEmrg {
+  background-color: #ff2056;
+  color: white;
+}
+
+.sidebar-sticky {
+  position: sticky;
+  top: 100px;
+  align-self: flex-start;
+}
+.empty-state {
+  padding: 80px 20px;
+}
+.empty-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #f1f2f5;
+  color: #c4c8d0;
+}
+.empty-sub {
+  color: #9ca3af;
+}
+@media (max-width: 576px) {
+  nav .navbar-brand p,
+  nav .right-side .add-extra,
+  nav .right-side .bell,
+  nav .right-side .gear {
+    display: none;
+  }
+  nav .navbar-brand h3 {
+    font-size: 1.25rem;
+  }
+  nav .right-side .add {
+    padding: 9px 16px;
+  }
+}
